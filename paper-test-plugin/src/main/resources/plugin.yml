@@ -1,0 +1,15 @@
+name: MineplexQueueTestServer
+version: 0.1.0
+main: com.cory.mineplexqueue.testserver.MineplexQueueTestPlugin
+api-version: '1.21'
+description: Private test harness for Mineplex Queue compass and game-browser scans.
+authors:
+  - Cory
+  - Codex
+commands:
+  sv:
+    description: Fake Mineplex server switch command.
+    usage: /sv <server>
+  mpqtest:
+    description: Mineplex Queue test harness helpers.
+    usage: /mpqtest <give|browser|category>

@@ -1,0 +1,11 @@
+.gradle/
+run/
+build/
+out/
+*.iml
+.idea/
+.vscode/
+gradle-*/
+gradle-*.zip
+/paper-test-plugin/.gradle/
+/paper-test-plugin/build/

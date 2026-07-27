@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mineplexqueue",
+  "version": "${version}",
+  "name": "Mineplex Queue",
+  "description": "Client-side Mineplex game finder and queue notifier.",
+  "authors": [
+    "Cory",
+    "Codex"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.cory.mineplexqueue.MineplexQueueClient"
+    ]
+  },
+  "mixins": [
+    "mineplexqueue.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21"
+  }
+}
